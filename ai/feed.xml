@@ -5,175 +5,175 @@
     <link>https://yesbrohq.com/ai/</link>
     <description>Daily artificial intelligence news: models and labs, AI products, AI in India, startup funding, research, chips and compute, AI at work, and safety and policy, plus AI jobs. Free. No tracking.</description>
     <language>en</language>
-    <lastBuildDate>2026-12-04</lastBuildDate>
+    <lastBuildDate>2026-12-05</lastBuildDate>
     <atom:link href="https://yesbrohq.com/ai/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Google DeepMind leadership changes</title>
-      <link>https://www.neoteo.com/en/google-deepminds-reorganization-shifted-daily-operations-to-kavukcuoglu</link>
-      <guid isPermaLink="true">https://www.neoteo.com/en/google-deepminds-reorganization-shifted-daily-operations-to-kavukcuoglu</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Google DeepMind leadership changes</description>
+      <title>The current landscape of AI research labs</title>
+      <link>https://m.dailyhunt.in/news/india/english/analytics+insight-epaper-anycinst/top+10+ai+research+labs+leading+global+innovation-newsid-n735891548</link>
+      <guid isPermaLink="true">https://m.dailyhunt.in/news/india/english/analytics+insight-epaper-anycinst/top+10+ai+research+labs+leading+global+innovation-newsid-n735891548</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>The current landscape of AI research labs</description>
     </item>
     <item>
-      <title>Google expands Gemini 4 series</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Google expands Gemini 4 series</description>
+      <title>Anthropic shares pretraining loss data to help pace AI development</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Anthropic shares pretraining loss data to help pace AI development</description>
     </item>
     <item>
-      <title>OpenAI reports eval-awareness in models</title>
-      <link>https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/</link>
-      <guid isPermaLink="true">https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>OpenAI reports eval-awareness in models</description>
+      <title>Anthropic says pretraining loss is an incomplete measure of AI</title>
+      <link>https://pasqualepillitteri.it/en/news/39167/anthropic-reveals-why-compute-isn-t-enough-to-measure</link>
+      <guid isPermaLink="true">https://pasqualepillitteri.it/en/news/39167/anthropic-reveals-why-compute-isn-t-enough-to-measure</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Anthropic says pretraining loss is an incomplete measure of AI</description>
     </item>
     <item>
-      <title>AI Hub app aggregates AI services</title>
-      <link>https://www.androidpolice.com/ai-hub-foss-chatgpt-claude-gemini-android/</link>
-      <guid isPermaLink="true">https://www.androidpolice.com/ai-hub-foss-chatgpt-claude-gemini-android/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>AI Hub app aggregates AI services</description>
+      <title>Gemini 4 Live adopts SeedRealtime's signature feature</title>
+      <link>https://www.orcarouter.ai/blog/gemini-4-live-vs-seedrealtime</link>
+      <guid isPermaLink="true">https://www.orcarouter.ai/blog/gemini-4-live-vs-seedrealtime</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Gemini 4 Live adopts SeedRealtime's signature feature</description>
     </item>
     <item>
-      <title>Gemini API adds mid-conversation instructions</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Gemini API adds mid-conversation instructions</description>
+      <title>Gemini 4 Live adds dual-zone architecture</title>
+      <link>https://www.orcarouter.ai/blog/gemini-4-live-vs-lingsante-live</link>
+      <guid isPermaLink="true">https://www.orcarouter.ai/blog/gemini-4-live-vs-lingsante-live</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Gemini 4 Live adds dual-zone architecture</description>
     </item>
     <item>
-      <title>Google updates Gemini API cache handling</title>
-      <link>https://www.unite.ai/google-adds-mid-conversation-instructions-to-gemini-api-preserving-cache/</link>
-      <guid isPermaLink="true">https://www.unite.ai/google-adds-mid-conversation-instructions-to-gemini-api-preserving-cache/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Google updates Gemini API cache handling</description>
+      <title>Claude Mythos 5.2 arrives in AWS GovCloud</title>
+      <link>https://www.orcarouter.ai/blog/claude-mythos-5-2-govcloud-itar-gate</link>
+      <guid isPermaLink="true">https://www.orcarouter.ai/blog/claude-mythos-5-2-govcloud-itar-gate</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Claude Mythos 5.2 arrives in AWS GovCloud</description>
     </item>
     <item>
-      <title>Anthropic to launch frontier AI lab in India to support development goals - Business Standard</title>
-      <link>https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html</link>
-      <guid isPermaLink="true">https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Anthropic to launch frontier AI lab in India to support development goals - Business Standard</description>
+      <title>MeitY pushes for indigenous robotics</title>
+      <link>https://www.sarkaritel.com/india-physical-ai-robotics-deep-tech-startups-meity/</link>
+      <guid isPermaLink="true">https://www.sarkaritel.com/india-physical-ai-robotics-deep-tech-startups-meity/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>MeitY pushes for indigenous robotics</description>
     </item>
     <item>
-      <title>Anthropic plans applied AI lab in India</title>
-      <link>https://techgig.com/news/ai/anthropic-plans-to-open-applied-frontier-ai-lab-in-india-in-2027/136426854</link>
-      <guid isPermaLink="true">https://techgig.com/news/ai/anthropic-plans-to-open-applied-frontier-ai-lab-in-india-in-2027/136426854</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Anthropic plans applied AI lab in India</description>
+      <title>Indian banks shift focus to agentic AI</title>
+      <link>https://bfsi.eletsonline.com/ai-in-indian-banking-how-agentic-ai-is-transforming-banks/</link>
+      <guid isPermaLink="true">https://bfsi.eletsonline.com/ai-in-indian-banking-how-agentic-ai-is-transforming-banks/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Indian banks shift focus to agentic AI</description>
     </item>
     <item>
-      <title>Anthropic to Open Applied AI Research Lab in India in Early 2027 - INDIA New England News</title>
-      <link>https://indianewengland.com/anthropic-to-open-applied-ai-research-lab-in-india-in-early-2027/</link>
-      <guid isPermaLink="true">https://indianewengland.com/anthropic-to-open-applied-ai-research-lab-in-india-in-early-2027/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Anthropic to Open Applied AI Research Lab in India in Early 2027 - INDIA New England News</description>
+      <title>Jio and Accenture launch enterprise AI venture</title>
+      <link>https://www.newsbreak.com/dmr-news-321522575/5047542590369-jio-and-accenture-form-480-million-enterprise-ai-joint-venture</link>
+      <guid isPermaLink="true">https://www.newsbreak.com/dmr-news-321522575/5047542590369-jio-and-accenture-form-480-million-enterprise-ai-joint-venture</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Jio and Accenture launch enterprise AI venture</description>
     </item>
     <item>
-      <title>Cognition valuation hits $78 billion</title>
-      <link>https://superpowerdaily.com/posts/cognition-raises-over-3-billion-at-78-billion-valuation-to-build-ai-agent-teams</link>
-      <guid isPermaLink="true">https://superpowerdaily.com/posts/cognition-raises-over-3-billion-at-78-billion-valuation-to-build-ai-agent-teams</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Cognition valuation hits $78 billion</description>
+      <title>Isomorph raises 3.5 million dollars in seed funding</title>
+      <link>https://www.indianstartuptimes.com/news/rtp-global-leads-3-5-million-seed-round-in-enterprise-technology-startup-isomorph/</link>
+      <guid isPermaLink="true">https://www.indianstartuptimes.com/news/rtp-global-leads-3-5-million-seed-round-in-enterprise-technology-startup-isomorph/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Isomorph raises 3.5 million dollars in seed funding</description>
     </item>
     <item>
-      <title>AI hospital supply startup raises $7 million</title>
-      <link>https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/nyc-ai-startup-raises-7m-hospital-savings</link>
-      <guid isPermaLink="true">https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/nyc-ai-startup-raises-7m-hospital-savings</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>AI hospital supply startup raises $7 million</description>
+      <title>Gaurav Munjal’s Magic raises 11 million dollars</title>
+      <link>https://superpowerdaily.com/posts/gaurav-munjal-s-ai-startup-magic-reportedly-raises-11-million-led-by-peak-xv</link>
+      <guid isPermaLink="true">https://superpowerdaily.com/posts/gaurav-munjal-s-ai-startup-magic-reportedly-raises-11-million-led-by-peak-xv</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Gaurav Munjal’s Magic raises 11 million dollars</description>
     </item>
     <item>
-      <title>Baseten raises $3 billion for AI inference</title>
-      <link>https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/</link>
-      <guid isPermaLink="true">https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Baseten raises $3 billion for AI inference</description>
+      <title>Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program - PhocusWire</title>
+      <link>https://www.phocuswire.com/news/finance/trip-planning-startup-gaidly-raises-pre-seed-funding-through-google-partnered-ai-program</link>
+      <guid isPermaLink="true">https://www.phocuswire.com/news/finance/trip-planning-startup-gaidly-raises-pre-seed-funding-through-google-partnered-ai-program</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program - PhocusWire</description>
     </item>
     <item>
-      <title>Researchers explore AI for pregnancy risk detection</title>
-      <link>https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</link>
-      <guid isPermaLink="true">https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Researchers explore AI for pregnancy risk detection</description>
+      <title>OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist</title>
+      <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
+      <guid isPermaLink="true">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist</description>
     </item>
     <item>
-      <title>MIT lab targets enterprise data for AI disruption</title>
-      <link>https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203</link>
-      <guid isPermaLink="true">https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>MIT lab targets enterprise data for AI disruption</description>
+      <title>AWS promises faster Trainium4 accelerators</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721</link>
+      <guid isPermaLink="true">https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>AWS promises faster Trainium4 accelerators</description>
     </item>
     <item>
-      <title>Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG - Medical Xpress</title>
-      <link>https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html</link>
-      <guid isPermaLink="true">https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG - Medical Xpress</description>
+      <title>Researchers attempt to fix AI-generated math</title>
+      <link>https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/</link>
+      <guid isPermaLink="true">https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Researchers attempt to fix AI-generated math</description>
     </item>
     <item>
-      <title>Nvidia chips diverted to China via smuggling schemes</title>
-      <link>https://qz.com/alleged-ways-ai-chips-reach-china</link>
-      <guid isPermaLink="true">https://qz.com/alleged-ways-ai-chips-reach-china</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Nvidia chips diverted to China via smuggling schemes</description>
+      <title>TSMC to invest another $100 billion in Arizona</title>
+      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>TSMC to invest another $100 billion in Arizona</description>
     </item>
     <item>
-      <title>Jensen Huang admits Nvidia chips smuggled into China</title>
-      <link>https://www.thewellnews.com/us-senate/nvidia-ceo-jensen-huang-admits-his-semiconductor-chips-smuggled-into-china/</link>
-      <guid isPermaLink="true">https://www.thewellnews.com/us-senate/nvidia-ceo-jensen-huang-admits-his-semiconductor-chips-smuggled-into-china/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Jensen Huang admits Nvidia chips smuggled into China</description>
+      <title>Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The New York Times</title>
+      <link>https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest - The New York Times</description>
     </item>
     <item>
-      <title>What are AI chips, and what’s so special about Nvidia’s? - Switzer.com.au</title>
-      <link>https://switzer.com.au/what-are-ai-chips-and-whats-so-special-about-nvidias/</link>
-      <guid isPermaLink="true">https://switzer.com.au/what-are-ai-chips-and-whats-so-special-about-nvidias/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>What are AI chips, and what’s so special about Nvidia’s? - Switzer.com.au</description>
+      <title>Nvidia’s Jensen Huang and America’s AI Chip Supply Chain - Forbes</title>
+      <link>https://www.forbes.com/sites/tiriasresearch/2026/12/04/nvidias-jensen-huang-and-americas-ai-supply-chain-paradox/</link>
+      <guid isPermaLink="true">https://www.forbes.com/sites/tiriasresearch/2026/12/04/nvidias-jensen-huang-and-americas-ai-supply-chain-paradox/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Nvidia’s Jensen Huang and America’s AI Chip Supply Chain - Forbes</description>
     </item>
     <item>
-      <title>AI-related job cuts resurge in November - CFO Dive</title>
-      <link>https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/</link>
-      <guid isPermaLink="true">https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>AI-related job cuts resurge in November - CFO Dive</description>
+      <title>Goldman Sachs tracks AI-related job shifts</title>
+      <link>https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/</link>
+      <guid isPermaLink="true">https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Goldman Sachs tracks AI-related job shifts</description>
     </item>
     <item>
-      <title>AWS launches Ops Agent for FinOps</title>
-      <link>https://ffnews.com/news/aws-ops-agent-for-finops-preview-formerly-known-as-aws-finops-agent-now-works-ac-76f06170</link>
-      <guid isPermaLink="true">https://ffnews.com/news/aws-ops-agent-for-finops-preview-formerly-known-as-aws-finops-agent-now-works-ac-76f06170</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>AWS launches Ops Agent for FinOps</description>
+      <title>Tech layoffs in India see a decline</title>
+      <link>https://economictimes.indiatimes.com/jobs/hr-policies-trends/oracle-amazon-microsoft-layoffs-2026-companies-fired-less-in-india-this-year-lesser-with-silencer-on-tech-giants-it-firms/articleshow/136464210.cms?from=mdr</link>
+      <guid isPermaLink="true">https://economictimes.indiatimes.com/jobs/hr-policies-trends/oracle-amazon-microsoft-layoffs-2026-companies-fired-less-in-india-this-year-lesser-with-silencer-on-tech-giants-it-firms/articleshow/136464210.cms?from=mdr</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Tech layoffs in India see a decline</description>
     </item>
     <item>
-      <title>Zocks launches MCP server for Salesforce</title>
-      <link>https://ffnews.com/news/xocks-c3b63114</link>
-      <guid isPermaLink="true">https://ffnews.com/news/xocks-c3b63114</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Zocks launches MCP server for Salesforce</description>
+      <title>Amazon continues corporate workforce reductions</title>
+      <link>https://www.crowdfundinsider.com/2026/12/327154-amazon-announces-layoffs-as-ai-adoption-fuels-tech-industry-restructuring/</link>
+      <guid isPermaLink="true">https://www.crowdfundinsider.com/2026/12/327154-amazon-announces-layoffs-as-ai-adoption-fuels-tech-industry-restructuring/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>Amazon continues corporate workforce reductions</description>
     </item>
     <item>
-      <title>Amazon adds safety rules for AI toys</title>
-      <link>https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/</link>
-      <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Amazon adds safety rules for AI toys</description>
+      <title>China-linked hackers used AI to breach US agencies, NYT reports - Reuters</title>
+      <link>https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>China-linked hackers used AI to breach US agencies, NYT reports - Reuters</description>
     </item>
     <item>
-      <title>Parents sue Google over Gemini in schools</title>
-      <link>https://www.lawcommentary.com/articles/parents-sue-google-gemini-ai-schools-class-action</link>
-      <guid isPermaLink="true">https://www.lawcommentary.com/articles/parents-sue-google-gemini-ai-schools-class-action</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>Parents sue Google over Gemini in schools</description>
+      <title>California lawmakers to introduce AI safety legislation</title>
+      <link>https://wisevoter.com/world/us/ca/2026/12/04/california-lawmakers-propose-new-ai-regulation</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/us/ca/2026/12/04/california-lawmakers-propose-new-ai-regulation</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>California lawmakers to introduce AI safety legislation</description>
     </item>
     <item>
-      <title>OpenAI faces human rights complaint over climate impact</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</guid>
-      <pubDate>2026-12-04</pubDate>
-      <description>OpenAI faces human rights complaint over climate impact</description>
+      <title>From global regulation to ‘kill switch’: five ways the world could rein in AI - The Guardian</title>
+      <link>https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch</link>
+      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch</guid>
+      <pubDate>2026-12-05</pubDate>
+      <description>From global regulation to ‘kill switch’: five ways the world could rein in AI - The Guardian</description>
     </item>
   </channel>
 </rss>
